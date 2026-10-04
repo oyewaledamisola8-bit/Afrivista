@@ -1,0 +1,468 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+}
+
+img {
+    /* max-width: 100%; */
+    /* display: block; */
+    height: auto;
+}
+
+.nav-section {
+    background: url(Images/giraffe.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    /* height: 600px; */
+    padding: 1% 0 8% 0;
+}
+
+.nav-bar {
+    display: flex;
+    gap: 25%;
+    margin: 0 5%;
+    padding: 0.5% 0 1.5% 1%;
+    /* border: 2px solid red; */
+    border-radius: 30px;
+    background: #1419194D;
+}
+
+.nav-child:nth-child(1) span {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    /* align-items: last baseline; */
+}
+
+.nav-child:nth-child(1) img {
+    /* width: %; */
+}
+
+.nav-child:nth-child(2) {
+    display: flex;
+    justify-content: space-between;
+    margin: 1.5% 0 0 0;
+    width: 65%;
+}
+
+.nav-bar div:nth-child(2) div {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.nav-content {
+    margin: 5% 0 0 5%;
+    color: #fff;
+    width: 45%;
+}
+
+.nav-content h3 {
+    margin: 2% 0 0 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.nav-content h1 {
+    margin: 0 0 1% 0;
+    font-size: 48px;
+    font-weight: 600;
+}
+
+.nav-content p {
+    width: 50%;
+}
+
+.nav-content span {
+    /* border: 2px solid red; */
+    display: inline-block;
+    padding: 1% 2%;
+    margin: 1% 0 0 0;
+    border-radius: 20px;
+    background: #A76C34;
+}
+
+.about-section {
+    padding: 5% 7% 0 7%;
+    background: #e4d1c0;
+    height: 720px;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: row;
+    gap: 25%;
+
+}
+
+.about-child:nth-child(2) {
+    padding: 12% 0 0 0;
+}
+
+.about-child:nth-child(2) h2 {
+    color: #A76C34;
+    padding: 0 0 2% 0;
+}
+
+.about-child:nth-child(2) h3 {
+    font-weight: 500;
+    font-size: 24px;
+    padding: 0 0 2% 0;
+}
+
+.about-child:nth-child(2) span {
+    color: #A76C34;
+    font-size: 24px;
+}
+
+.about-child:nth-child(2) p {
+    width: 70%;
+}
+
+.about-child:nth-child(1) img:nth-child(2) {
+    width: 100%;
+    z-index: 1;
+    transform: translate(180px, -200px);
+}
+
+.tour-section {
+    padding: 7% 7%;
+    background: url(Images/egyptian.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.tour-child h1 {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 500;
+    color: #F6F0EB;
+    margin: 0 0 4% 0;
+}
+
+.tour-child:nth-child(2) {
+    display: flex;
+    gap: 2%;
+    justify-content: space-between;
+}
+
+.tour-item {
+    background: #402D1A80;
+    border-radius: 20px;
+    text-align: center;
+    width: 35%;
+    padding: 2% 0 5% 0;
+    color: #F6F0EB;
+}
+
+.tour-item img {
+    border: 2px solid #A76C34;
+    background-color: #A76C34;
+    padding: 4%;
+    margin: 0 0 2% 0;
+    border-radius: 39px;
+}
+
+.tour-item h2 {
+    margin: 0 0 2% 0;
+}
+
+.destination-section {
+    background: #e4d1c0;
+    padding: 3% 0 3% 0;
+}
+
+.destination-parent {
+    display: flex;
+    flex-direction: column;
+}
+
+.destination-child:nth-child(1) {
+    text-align: center;
+}
+
+.destination-child:nth-child(2) {
+    display: flex;
+    justify-content: center;
+    padding: 1% 0 0 0;
+    gap: 3%;
+    /* width: 100%; */
+}
+
+.destination-child:nth-child(2) div {
+    border: 1px solid #A76C34;
+    padding: .6% 4%;
+    border-radius: 20px;
+    color: #A76C34;
+}
+
+.destination-child:nth-child(2) div:nth-child(1) {
+    padding: .5% 2% 0 2%;
+    background-color: #A76C34;
+    color: #F2E9E1;
+}
+
+.destination-child:nth-child(3) {
+    /* width: 100%; */
+    display: flex;
+    justify-content: center;
+    padding: 3% 0 0 0;
+    gap: 1%;
+}
+
+.destination-item {
+    border: .1px solid #e4d1c0;
+    border-radius: 22px;
+    background: #F2E9E1;
+    padding: 0 0 1% 0;
+    box-shadow: 0 4px 4px 0 #00000040;
+}
+
+.destination-item h3 {
+    font-size: 20px;
+    font-weight: 600;
+    padding: 2% 0 0 0;
+}
+
+.destination-item p {
+    padding: 2% 0 2% 0;
+    font-size: 12px;
+}
+
+.destination-item span {
+    padding: 3% 0 0 0;
+    font-size: 14px;
+    color: #86562A;
+}
+
+.item-content {
+    padding: 0 0 0 5%;
+    color: #3A2612;
+}
+
+.image-container h1 {
+    padding: 3% 0 0 0;
+    text-align: center;
+    color: #A76C34;
+    font-size: 48px;
+    font-weight: 500;
+}
+
+.image-grid {
+    text-align: center;
+    padding: 28px 0 0 0;
+}
+
+.image-grid img {
+    width: 85%;
+}
+
+.testimonial-section {
+    text-align: center;
+    padding: 70px 0;
+    color: #FFFEFD;
+    background: url(Images/dawn.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.testimonial-section img {
+    display: inline-block;
+    margin: 10px 0 6px 0;
+}
+
+.testimonial-section h2 {
+    width: 46%;
+    margin: 8px 0 0 0;
+    margin: 0 27%;
+    color: #FFFEFD;
+}
+
+.testimonial-section span {
+    color: #FFF6E6;
+    display: inline-block;
+    padding: 4px 0 0 0;
+}
+
+.about-section2 {
+    padding: 5% 5% 0 6%;
+    background: #e4d1c0;
+    height: 720px;
+}
+
+.about-content2 {
+    display: flex;
+    gap: 28%;
+    align-items: flex-start;
+}
+
+.about-item {
+    margin: 32px 0 0 0;
+    /* border: 2px solid red; */
+    border-radius: 20px;
+    background: #F2E9E1;
+    padding: 24px;
+    width: 100%;
+}
+
+.about-item form {
+    /* padding: 30% 0 0 0; */
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.about-child2 h1 {
+    margin: 80px 0 0 0;
+    font-size: 36px;
+    font-weight: 500;
+    text-align: center;
+    color: #A76C34;
+}
+
+.about-child2:nth-child(1) img:nth-child(2) {
+    z-index: 1;
+    display: block;
+    transform: translate(180px, -200px);
+}
+
+.child {
+    display: flex;
+    gap: 3%;
+}
+
+.child1 {
+    margin: 12px 0 0 0;
+}
+
+.about-item label {
+    font-size: 12px;
+    color: #3A2612;
+}
+
+.first-input {
+    padding: 12px 15px 12px 12px;
+    border-radius: 10px;
+    border: 1px solid #B7BFC7;
+    outline: none;
+    display: inline-block;
+}
+
+.about-item ::placeholder {
+    font-size: 16px;
+}
+
+.second-input {
+    padding: 12px 220px 16px 12px;
+    border-radius: 10px;
+    border: 1px solid #B7BFC7;
+    outline: none;
+    display: inline-block;
+}
+
+.form-bottom {
+    display: flex;
+    gap: 42%;
+    width: 100%;
+    margin: 20px 0 0 0;
+}
+
+.form-bottom div:nth-child(1) {
+    border: 2px solid #A76C34;
+    padding: 10px;
+    border-radius: 20px;
+    background: #A76C34;
+    color: #F6F0EB;
+    font-size: 14px;
+}
+
+.form-bottom div:nth-child(2) {
+    margin: 8px 0 0 0;
+    color: #A76C34;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+.afrivista-footer {
+    display: flex;
+    padding: 70px 42px 98px 42px;
+    justify-content: space-between;
+    color: #3A2612;
+    background: url(Images/africa.png) #d9bfa7 50%;
+   /* opacity: 90%; */
+    background-blend-mode: color-burn;
+    background-image: linear-gradient(90deg, #d9bfa7,);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.footer-child {
+    width: 25%;
+}
+
+.footer-child p {
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.footer-child li {
+    list-style: none;
+    color: #3A2612;
+    margin: 14px 0 0 0;
+}
+
+.footer-child li:nth-child(1) {
+    font-size: 20px;
+    font-weight: 500;
+    margin: 0 0 24px 0;
+    color: #3A2612;
+}
+
+.footer-child:last-child {
+    width: 28%;
+}
+
+.footer-child h2 {
+    font-size: 20px;
+    color: #3A2612;
+    font-weight: 500;
+}
+
+.footer-child label {
+    color: #3A2612;
+    font-size: 20px;
+    font-weight: 500;
+    display: inline-block;
+    margin: 24px 0 0 0;
+}
+
+.footer-child input {
+    padding: 14px 28px 14px 14px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    outline: none;
+    border: 2px solid #3A2612   ;
+}
+
+.footer-child button {
+    padding: 11px 50px 15px 0;
+    border-top-right-radius: 20px;
+    background-color: #A76C34;
+    border-bottom-right-radius: 20px;
+    outline: none;
+    border: 1px solid #A76C34;
+}
+
+
+.footer-child ::placeholder {
+    font-size: 16px;
+}
